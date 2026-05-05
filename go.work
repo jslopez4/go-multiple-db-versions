@@ -1,0 +1,9 @@
+go 1.25.0
+
+use (
+	.
+	./pkg/database/oracle/v11
+	./pkg/database/oracle/v19
+	./pkg/database/postgres/v12
+	./pkg/database/postgres/v18
+)
